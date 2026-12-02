@@ -35,6 +35,8 @@ toc:
 
 ## Conference
 
+[Conference 초록 및 발표 자료 보기 (Google Drive 권한 필요) →](https://drive.google.com/drive/folders/1Bzx1gqaE7gS4S2xn3lQA54Ak6BIS2GyJ?usp=sharing){: target="_blank" rel="noopener noreferrer" }
+
 <h3 id="conference-2026" class="publication-year">2026</h3>
 
 - [P] Kim SY et al. Shotgun Metagenomic Profiling of Scalp Swabs and Plucked Hairs in Recurrent Scalp Folliculitis. 9th KSCMI, 2026.11.07.
